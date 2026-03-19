@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Patakong Brand Colors */
+  --color-pk-black: #0A0A0A;
+  --color-pk-dark: #111111;
+  --color-pk-dark-card: #1A1A1A;
+  --color-pk-green: #00C853;
+  --color-pk-green-dark: #2E7D32;
+  --color-pk-green-light: #69F0AE;
+  --color-pk-gold: #FFD700;
+  --color-pk-gold-dark: #B8860B;
+  --color-pk-gold-light: #FFECB3;
+  --color-pk-white: #FAFAFA;
+  --color-pk-gray: #888888;
+  --color-pk-gray-dark: #333333;
+
+  /* Semantic Colors */
+  --color-background: #0A0A0A;
+  --color-foreground: #FAFAFA;
+  --color-muted: #888888;
+  --color-border: #333333;
+  --color-accent: #00C853;
+  --color-accent-gold: #FFD700;
+
+  /* Fonts */
+  --font-heading: var(--font-montserrat);
+  --font-body: var(--font-inter);
+  --font-sans: var(--font-inter);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(26, 26, 26, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 215, 0, 0.15);
+}
+
+/* Glow effects */
+.glow-green {
+  box-shadow: 0 0 20px rgba(0, 200, 83, 0.3);
+}
+
+.glow-gold {
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #FFD700, #B8860B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-green {
+  background: linear-gradient(135deg, #00C853, #69F0AE);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.border-glow-gold {
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.1), inset 0 0 15px rgba(255, 215, 0, 0.05);
+}
+
+.border-glow-green {
+  border: 1px solid rgba(0, 200, 83, 0.3);
+  box-shadow: 0 0 15px rgba(0, 200, 83, 0.1), inset 0 0 15px rgba(0, 200, 83, 0.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.6);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 215, 0, 0) 0%,
+    rgba(255, 215, 0, 0.1) 50%,
+    rgba(255, 215, 0, 0) 100%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 3s infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-pk-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-pk-gold), var(--color-pk-green));
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--color-pk-gold-light), var(--color-pk-green-light));
+}
+
+/* Selection */
+::selection {
+  background: rgba(255, 215, 0, 0.3);
+  color: var(--color-pk-white);
+}

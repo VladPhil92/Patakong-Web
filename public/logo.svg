@@ -1,0 +1,13 @@
+<svg width="180" height="50" viewBox="0 0 180 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Icono de plátano estilizado -->
+  <path d="M20 10 Q15 15 15 25 Q15 35 20 40 L22 40 Q17 35 17 25 Q17 15 22 10 Z" fill="url(#goldGradient)"/>
+  <path d="M24 8 Q19 13 19 25 Q19 37 24 42 L26 42 Q21 37 21 25 Q21 13 26 8 Z" fill="#00C853"/>
+  <!-- Texto PATAKONG -->
+  <text x="38" y="32" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="url(#goldGradient)">PATAKONG</text>
+</svg>
